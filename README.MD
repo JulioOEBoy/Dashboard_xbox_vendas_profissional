@@ -1,79 +1,78 @@
-🎮 Dashboard de Performance de Vendas Xbox (Excel)
+👋 E aí!
 
-🎯 Objetivo do Projeto
+Este repositório guarda um projeto que é a prova de que o Excel pode ser muito mais do que só tabelas chatas. A ideia aqui foi criar um Dashboard de Vendas do Xbox com um visual que a gente realmente gostaria de ver: profissional, moderno e com a cara da marca.
 
-Este projeto visa demonstrar a criação de um Dashboard de Vendas completo e profissional utilizando o Microsoft Excel. O objetivo principal é transformar dados brutos de assinaturas e vendas do ecossistema Xbox em informações visuais claras e acionáveis, permitindo uma análise eficaz do desempenho e suporte à tomada de decisões estratégicas.
+Se você precisa impressionar na reunião ou só quer ver seus dados de um jeito bonito, este é o lugar!
 
-✨ Características e Design
+🎨 O Visual (A Vibe Xbox)
 
-O dashboard foi desenvolvido seguindo um padrão visual corporativo de alta qualidade, com uma identidade visual inspirada na marca Xbox.
-
-🎨 Paleta de Cores
-
-A paleta de cores utilizada segue o padrão Xbox, garantindo um visual coeso e profissional:
+A gente se inspirou no design do próprio console e da interface do Xbox para fazer um dashboard que parece um aplicativo, não uma planilha.
 
 •
-Verde Xbox (#107C10): Utilizado para destaque de KPIs e elementos principais.
+Dark Mode Total: Fundo escuro para um visual premium e moderno.
 
 •
-Cinza Escuro/Preto (#1A1A1A): Utilizado no cabeçalho e fundo para um visual moderno e de alto contraste.
+Verde Neon: O verde clássico do Xbox é usado para destacar os números mais importantes (KPIs) e os gráficos.
 
 •
-Branco (#FFFFFF): Utilizado para textos e fundos de cards de KPI.
+Layout de Cards: As informações estão organizadas em "cards" bem definidos, fáceis de ler e de navegar.
 
-📊 Estrutura do Arquivo
+🚀 O Que Você Encontra no Dashboard?
 
-O arquivo Dashboard_Xbox_Vendas_Profissional.xlsx é composto por três abas principais, conforme boas práticas de Business Intelligence:
+O arquivo principal (Dashboard_Xbox_Vendas_PREMIUM.xlsx) tem tudo o que um relatório executivo precisa, mas de um jeito fácil de entender:
 
 1.
-Base de Dados: Contém os dados brutos de vendas e assinaturas.
+Números Chave (KPIs):
+
+•
+Total de Vendas
+
+•
+Quantas Unidades Foram Vendidas
+
+•
+Qual é o Produto (Plano) que está bombando
+
+•
+Qual o Tipo de Assinatura mais popular
+
+
 
 2.
-Tabelas Dinâmicas: Área de trabalho onde são realizados os cálculos e agrupamentos de dados para alimentar os gráficos e KPIs.
-
-3.
-Dashboard Final: A interface visual e interativa para a análise dos dados.
-
-📈 Componentes do Dashboard
-
-O dashboard inclui os seguintes elementos visuais e analíticos:
-
-Componente
-Descrição
-KPI Cards
-Exibição de métricas chave: Total de Vendas, Unidades Vendidas, Produto Destaque e Tipo de Assinatura Destaque.
-Gráfico de Vendas por Produto
-Análise da performance de vendas por tipo de plano (e.g., Ultimate, Core, Standard).
-Gráfico de Vendas por Região/Tipo
-Análise da distribuição de vendas por tipo de assinatura (e.g., Mensal, Trimestral, Anual).
-Gráfico de Evolução Temporal
-Visualização da tendência de vendas ao longo do tempo (mensal).
-Segmentações de Dados (Slicers)
-Filtros interativos para análise dinâmica dos dados.
-
-
-
-
-📁 Arquivos do Repositório
+Gráficos Essenciais:
 
 •
-base.xlsx: Arquivo contendo a base de dados bruta utilizada no projeto.
+Vendas por Plano: Para ver qual assinatura (Ultimate, Core, etc.) está na frente.
 
 •
-Dashboard_Xbox_Vendas_Profissional.xlsx: O arquivo final do dashboard, completo, formatado e funcional.
+Vendas por Tipo: Para entender se a galera prefere pagar mensal, trimestral ou anual.
 
-🛠️ Como Utilizar
+•
+Evolução Mensal: Para acompanhar a tendência das vendas ao longo do tempo.
 
-Para interagir com o dashboard:
+
+
+🛠️ Como Mexer
+
+É super simples:
 
 1.
-Baixe o arquivo Dashboard_Xbox_Vendas_Profissional.xlsx.
+Baixe o arquivo Dashboard_Xbox_Vendas_PREMIUM.xlsx.
 
 2.
-Abra-o no Microsoft Excel (versão 2010 ou superior).
+Abra no Excel.
 
 3.
-Utilize as Segmentações de Dados (Slicers) para filtrar as informações e observar a atualização dinâmica dos KPIs e gráficos.
+Use os filtros (Segmentações de Dados) para brincar com os dados e ver os gráficos e números mudarem na hora!
 
-Este projeto é um excelente exemplo de como transformar dados em insights visuais de forma profissional e esteticamente agradável.
+📂 Arquivos
+
+•
+base.xlsx: A base de dados original que usamos.
+
+•
+Dashboard_Xbox_Vendas_PREMIUM.xlsx: O dashboard final, pronto para uso.
+
+Qualquer dúvida, é só chamar! 😉
+
 
