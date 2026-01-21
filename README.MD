@@ -1,78 +1,39 @@
 👋 E aí!
 
-Este repositório guarda um projeto que é a prova de que o Excel pode ser muito mais do que só tabelas chatas. A ideia aqui foi criar um Dashboard de Vendas do Xbox com um visual que a gente realmente gostaria de ver: profissional, moderno e com a cara da marca.
+Esse repositório mostra um Dashboard de Vendas do Xbox feito no Excel nada de planilha sem graça. A proposta foi criar algo visual, moderno e fácil de entender, no estilo da própria marca Xbox.
 
-Se você precisa impressionar na reunião ou só quer ver seus dados de um jeito bonito, este é o lugar!
+🎮 O Dashboard
 
-🎨 O Visual (A Vibe Xbox)
+Dark mode
 
-A gente se inspirou no design do próprio console e da interface do Xbox para fazer um dashboard que parece um aplicativo, não uma planilha.
+Verde Xbox destacando os números importantes
 
-•
-Dark Mode Total: Fundo escuro para um visual premium e moderno.
+Layout em cards, estilo app
 
-•
-Verde Neon: O verde clássico do Xbox é usado para destacar os números mais importantes (KPIs) e os gráficos.
+📊 O que ele mostra
 
-•
-Layout de Cards: As informações estão organizadas em "cards" bem definidos, fáceis de ler e de navegar.
+Total de vendas e unidades vendidas
 
-🚀 O Que Você Encontra no Dashboard?
+Plano mais vendido
 
-O arquivo principal (Dashboard_Xbox_Vendas_PREMIUM.xlsx) tem tudo o que um relatório executivo precisa, mas de um jeito fácil de entender:
+Tipo de assinatura mais popular
 
-1.
-Números Chave (KPIs):
+Gráficos por plano, tipo de assinatura e evolução mensal
 
-•
-Total de Vendas
+🛠️ Como usar
 
-•
-Quantas Unidades Foram Vendidas
+Baixe o arquivo do dashboard
 
-•
-Qual é o Produto (Plano) que está bombando
+Abra no Excel
 
-•
-Qual o Tipo de Assinatura mais popular
-
-
-
-2.
-Gráficos Essenciais:
-
-•
-Vendas por Plano: Para ver qual assinatura (Ultimate, Core, etc.) está na frente.
-
-•
-Vendas por Tipo: Para entender se a galera prefere pagar mensal, trimestral ou anual.
-
-•
-Evolução Mensal: Para acompanhar a tendência das vendas ao longo do tempo.
-
-
-
-🛠️ Como Mexer
-
-É super simples:
-
-1.
-Baixe o arquivo Dashboard_Xbox_Vendas_PREMIUM.xlsx.
-
-2.
-Abra no Excel.
-
-3.
-Use os filtros (Segmentações de Dados) para brincar com os dados e ver os gráficos e números mudarem na hora!
+Use os filtros e veja tudo atualizar em tempo real
 
 📂 Arquivos
 
-•
-base.xlsx: A base de dados original que usamos.
+base.xlsx → base de dados original
 
-•
-Dashboard_Xbox_Vendas_PREMIUM.xlsx: O dashboard final, pronto para uso.
+dashboard_base.xlsx → dashboard visto no curso
 
-Qualquer dúvida, é só chamar! 😉
+Dashboard_Xbox_Vendas_PREMIUM.xlsx → versão final
 
-
+Qualquer coisa, só chamar 😉
